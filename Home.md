@@ -18,7 +18,7 @@ From the syllabus: "This course continues the material from Python Programming b
 
 ## Week 2: Introduction to Object Oriented Design
 > [[Go Fish Lab Group Component]]      
-> [Go Fish Lab Skeleton]()
+> [Go Fish Lab Skeleton](https://github.com/sullivaneg/CSI260/blob/main/Go-Fish-Skeleton)
 
 ## Week 3: Objects and Class in Python Part 1
 > [Go Fish Lab]()
