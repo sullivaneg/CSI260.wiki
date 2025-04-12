@@ -17,7 +17,7 @@ From the syllabus: "This course continues the material from Python Programming b
 > [List Comprehension]()
 
 ## Week 2: Introduction to Object Oriented Design
-> [[Go Fish Lab Group Component]]
+> [[Go Fish Lab Group Component]]      
 > [Go Fish Lab Skeleton]()
 
 ## Week 3: Objects and Class in Python Part 1
