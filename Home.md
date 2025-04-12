@@ -14,7 +14,7 @@ From the syllabus: "This course continues the material from Python Programming b
 
 # Labs
 ## Week 1: Review of Python
-> [List Comprehension]()
+> [List Comprehension](https://github.com/sullivaneg/CSI260-List-Comprehension-Lab/tree/main)
 
 ## Week 2: Introduction to Object Oriented Design
 > [[Go Fish Lab Group Component]]      
